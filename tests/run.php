@@ -157,7 +157,8 @@ if (count($argv) >= 6) {
     // Ripresa dopo interruzione: rimuove il record della 002 e la riesegue (idempotente).
     $pdo->exec("DELETE FROM gf_migrations WHERE version LIKE '002%'");
     t('Ripresa sicura dopo interruzione', count($m->migrate()) === 1);
-    t('Seed non duplicato', (int) $pdo->query("SELECT COUNT(*) FROM gf_pages WHERE slug = 'home'")->fetchColumn() === 1);
+    // Il seed di EU-CMS è vuoto (le pagine le crea l'installer): la home può mancare, ma non duplicarsi.
+    t('Seed non duplicato', (int) $pdo->query("SELECT COUNT(*) FROM gf_pages WHERE slug = 'home'")->fetchColumn() <= 1);
     t('Foreign key attive', (int) $pdo->query("SELECT COUNT(*) FROM information_schema.REFERENTIAL_CONSTRAINTS WHERE CONSTRAINT_SCHEMA = DATABASE()")->fetchColumn() >= 5);
 }
 

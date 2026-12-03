@@ -1,7 +1,7 @@
 <?php
 declare(strict_types=1);
 
-const GF_VERSION = '0.3.0';
+const GF_VERSION = '0.3.1';
 define('APP_PATH', __DIR__);
 
 // Profilo del sito: nel pacchetto è app/site.php (con i file del sito già fusi nel core);

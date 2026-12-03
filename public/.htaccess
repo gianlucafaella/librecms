@@ -1,0 +1,30 @@
+# CMS — Apache / LiteSpeed
+Options -Indexes -MultiViews
+DirectoryIndex index.php
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  # Inoltra l'header Authorization a PHP (API con token Bearer, anche con PHP-FPM/CGI)
+  RewriteCond %{HTTP:Authorization} .
+  RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+  # Blocca file e cartelle riservate se l'app è dentro la document root
+  RewriteRule ^(app|vendor|storage|tests|bin|dist)(/|$) - [F,L]
+  RewriteRule (^|/)\.(?!well-known/) - [F,L]
+  RewriteRule \.(md|lock|key|sql|log|dist|bak|ini|sh|zip|json)$ - [F,L,NC]
+  # Nessuno script PHP eseguibile direttamente oltre al front controller (e a setup.php durante l'installazione)
+  RewriteRule ^(?!index\.php$|setup\.php$).*\.(php\d?|phtml|phar)$ - [F,L,NC]
+  # File esistenti serviti direttamente, tutto il resto al front controller
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+  RewriteRule ^ index.php [L,QSA]
+</IfModule>
+
+<IfModule mod_headers.c>
+  # I file statici non passano da PHP: header di sicurezza applicati qui
+  <FilesMatch "\.(css|js|woff2|svg|png|jpe?g|webp|avif|gif|ico|pdf|txt)$">
+    Header set X-Content-Type-Options "nosniff"
+  </FilesMatch>
+  <FilesMatch "\.(css|js|woff2|svg|png|jpe?g|webp|avif|gif|ico)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Export WXR minimo per i test dell'importer (pagine Elementor, note Gutenberg, segnaposto, GiveWP). Dati inventati. -->
+<rss version="2.0" xmlns:excerpt="http://wordpress.org/export/1.2/excerpt/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:wp="http://wordpress.org/export/1.2/">
+<channel>
+  <title>Prova</title>
+  <link>https://www.culturasommersa.it</link>
+  <wp:wxr_version>1.2</wp:wxr_version>
+  <wp:author><wp:author_id>9</wp:author_id><wp:author_login><![CDATA[testimp]]></wp:author_login><wp:author_email><![CDATA[x@example.test]]></wp:author_email><wp:author_display_name><![CDATA[Autrice Import Test]]></wp:author_display_name></wp:author>
+
+  <item>
+    <title><![CDATA[immagine]]></title>
+    <wp:post_id>9001</wp:post_id><wp:post_type><![CDATA[attachment]]></wp:post_type><wp:status><![CDATA[inherit]]></wp:status><wp:post_name><![CDATA[immagine]]></wp:post_name>
+    <wp:attachment_url><![CDATA[https://www.culturasommersa.it/wp-content/uploads/2099/01/test-imp-cover.png]]></wp:attachment_url>
+  </item>
+
+  <item>
+    <title><![CDATA[test-imp-pagina.]]></title>
+    <link>https://www.culturasommersa.it/test-imp-pagina/</link>
+    <content:encoded><![CDATA[<style>.e-con{display:flex}</style>
+<h1>test-imp-pagina.</h1>
+<h2>valorizzare.</h2>
+<p style="text-align: center;">Testo con <strong>grassetto</strong> e un <a href="https://www.culturasommersa.it/progetto/">link interno</a>.</p>https://youtu.be/deTmwOh3KEE<p>Dopo il video.</p>https://vimeo.com/235215203<p>Dopo il segnaposto.</p>
+<img width="800" height="450" src="https://www.culturasommersa.it/wp-content/uploads/2099/01/test-imp-foto.png" alt="" srcset="x 300w" />
+					<p>Citazione del testimonial.</p>
+						Autore della citazione
+						dal libro "Titolo" (Autore 2001) ¹
+<form action="https://www.culturasommersa.it/wp-admin/admin-ajax.php"><label>Nome</label><input name="n"><button>Invia</button></form>
+<ul><li><a>Whatsapp</a></li><li><a>Telegram</a></li></ul>
+<a href="https://www.instagram.com/esempio/">Instagram</a>
+<a href="https://t.me/esempio">Telegram</a>
+<script>alert(1)</script>
+<h2>bibliografia.</h2> ¹Rossi, Mario, 2001. <i>Un libro</i>. Editore.² Bianchi, Anna, 2002. <i>Un altro</i>. Editore.]]></content:encoded>
+    <excerpt:encoded><![CDATA[]]></excerpt:encoded>
+    <wp:post_id>9002</wp:post_id><wp:post_date><![CDATA[2024-01-10 10:00:00]]></wp:post_date><wp:post_name><![CDATA[test-imp-pagina]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status><wp:post_type><![CDATA[page]]></wp:post_type>
+    <wp:postmeta><wp:meta_key><![CDATA[_elementor_data]]></wp:meta_key><wp:meta_value><![CDATA[[{"elType":"section","elements":[{"elType":"widget","widgetType":"xpro-block-quote","settings":{"quote_description":"Citazione del testimonial.","quote_title":"Autore della citazione","quote_designation":"dal libro \"Titolo\" (Autore 2001) ¹"}}]}]]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key><![CDATA[_aioseo_description]]></wp:meta_key><wp:meta_value><![CDATA[Descrizione scritta a mano.]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key><![CDATA[_aioseo_title]]></wp:meta_key><wp:meta_value><![CDATA[#post_title #separator_sa #site_title]]></wp:meta_value></wp:postmeta>
+  </item>
+
+  <item>
+    <title><![CDATA[Solo Give]]></title>
+    <link>https://www.culturasommersa.it/test-imp-give/</link>
+    <content:encoded><![CDATA[[give_receipt]]]></content:encoded>
+    <wp:post_id>9003</wp:post_id><wp:post_date><![CDATA[2024-01-10 10:00:00]]></wp:post_date><wp:post_name><![CDATA[test-imp-give]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status><wp:post_type><![CDATA[page]]></wp:post_type>
+  </item>
+
+  <item>
+    <title><![CDATA[Articolo Import Test]]></title>
+    <link>https://www.culturasommersa.it/2024/02/03/test-imp-articolo/</link>
+    <dc:creator><![CDATA[testimp]]></dc:creator>
+    <category domain="category" nicename="test-imp-cat"><![CDATA[Categoria Import]]></category>
+    <category domain="post_tag" nicename="test-imp-tag"><![CDATA[Tag Import]]></category>
+    <content:encoded><![CDATA[<!-- wp:paragraph -->
+<p>Prima frase<sup data-fn="aaaa1111-2222-3333-4444-555566667777" class="fn"><a href="#aaaa1111-2222-3333-4444-555566667777" id="aaaa1111-2222-3333-4444-555566667777-link">1</a></sup>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"fontSize":"large"} -->
+<p class="has-large-font-size">Bibliografia</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:footnotes /-->]]></content:encoded>
+    <excerpt:encoded><![CDATA[Estratto di prova.]]></excerpt:encoded>
+    <wp:post_id>9004</wp:post_id><wp:post_date><![CDATA[2024-02-03 09:00:00]]></wp:post_date><wp:post_name><![CDATA[test-imp-articolo]]></wp:post_name>
+    <wp:status><![CDATA[publish]]></wp:status><wp:post_type><![CDATA[post]]></wp:post_type>
+    <wp:postmeta><wp:meta_key><![CDATA[_thumbnail_id]]></wp:meta_key><wp:meta_value><![CDATA[9001]]></wp:meta_value></wp:postmeta>
+    <wp:postmeta><wp:meta_key><![CDATA[footnotes]]></wp:meta_key><wp:meta_value><![CDATA[[{"content":"Verdi, Luca. 2020. <em>Opera</em>. <a href=\"https://example.org/x\">Link</a><script>alert(1)</script>","id":"aaaa1111-2222-3333-4444-555566667777"}]]]></wp:meta_value></wp:postmeta>
+  </item>
+</channel>
+</rss>

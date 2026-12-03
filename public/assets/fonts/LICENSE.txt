@@ -1,0 +1,3 @@
+Zen Maru Gothic — Copyright 2021 The Zen Project Authors (https://github.com/googlefonts/zen-marugothic)
+Licenza: SIL Open Font License 1.1 — https://openfontlicense.org
+File: sottoinsieme latin (pesi 400, 500, 700) da Google Fonts, ospitati localmente (nessuna richiesta a server terzi).

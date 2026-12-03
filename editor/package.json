@@ -1,0 +1,15 @@
+{
+  "name": "gf-editor",
+  "private": true,
+  "description": "Bundle dell'editor visuale del CMS (solo sviluppo). Output: public/assets/js/editor.js",
+  "scripts": {
+    "build": "esbuild src/editor.js --bundle --minify --format=iife --target=es2020 --legal-comments=external --outfile=../public/assets/js/editor.js"
+  },
+  "dependencies": {
+    "@tiptap/core": "3.35.0",
+    "@tiptap/extension-image": "3.35.0",
+    "@tiptap/pm": "3.35.0",
+    "@tiptap/starter-kit": "3.35.0",
+    "esbuild": "0.28.2"
+  }
+}

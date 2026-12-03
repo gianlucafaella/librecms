@@ -1,0 +1,7 @@
+# Fine riga LF ovunque (script shell, PHP e asset identici tra Windows e server)
+* text=auto eol=lf
+*.woff2 binary
+*.png binary
+*.jpg binary
+*.webp binary
+*.zip binary

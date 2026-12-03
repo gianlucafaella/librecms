@@ -1,0 +1,9 @@
+# Cartella dei media caricati.
+# Solo direttive già accettate dal .htaccess principale: su alcuni hosting condivisi
+# Options -ExecCGI, RemoveHandler/RemoveType, Require e php_flag qui dentro causano errore 500
+# su tutti i file. Il blocco degli script (.php e simili → 403) arriva da public/.htaccess.
+Options -Indexes
+<IfModule mod_headers.c>
+  # Il browser non deve mai interpretare un file caricato come tipo diverso da quello dichiarato
+  Header set X-Content-Type-Options "nosniff"
+</IfModule>

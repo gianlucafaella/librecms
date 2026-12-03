@@ -1,0 +1,22 @@
+# Strumenti locali (PHP/MariaDB portatili)
+/tools/
+# Dati runtime e segreti
+/app/config/config.php
+/app/config/secret.key
+/app/config/installed.lock
+/app/config/install.verifier
+/app/storage/*
+!/app/storage/.gitkeep
+/public/media/*
+!/public/media/.htaccess
+/dist/
+*.log
+
+# Export WordPress (contiene dati degli autori)
+*.WordPress.*.xml
+
+# Dipendenze di sviluppo editor
+/editor/node_modules/
+
+# Dati di sviluppo dei siti (config, storage, media)
+/sites/*/.dev/
